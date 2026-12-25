@@ -3,9 +3,9 @@
 <h3 align="center">I study how systems get fooled, and build ones that are harder to fool.</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-abdullah-ali-307744386"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://adversarial-attack-defense-hhqs4tdmu4cq6mevidwdft.streamlit.app/"><b>Try my live demo</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/abyssllll1?tab=repositories"><b>All my repositories</b></a>
+  <a href="https://www.linkedin.com/in/muhammad-abdullah-ali-307744386"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
+  <a href="https://adversarial-attack-defense-hhqs4tdmu4cq6mevidwdft.streamlit.app/"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/btn-demo.svg" height="42" alt="Try my live demo"></a>&nbsp;
+  <a href="https://github.com/abyssllll1?tab=repositories"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/btn-repos.svg" height="42" alt="All my repositories"></a>
 </p>
 
 ## 👋 About me
