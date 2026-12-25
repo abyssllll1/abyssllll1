@@ -1,20 +1,19 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/banner-dark.svg"><img alt="Muhammad Abdullah Ali. Cybersecurity student in Islamabad. Python, C++ and adversarial ML." src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/banner-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/banner-dark.svg"><img alt="Muhammad Abdullah Ali. Cybersecurity student. Networking, ethical hacking and OSINT." src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/banner-light.svg" width="100%"></picture>
 
-<h3 align="center">I study how systems get fooled, and build ones that are harder to fool.</h3>
+<h3 align="center">I learn how systems break, so I can help secure them.</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-abdullah-ali-307744386"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
-  <a href="https://adversarial-attack-defense-hhqs4tdmu4cq6mevidwdft.streamlit.app/"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/btn-demo.svg" height="42" alt="Try my live demo"></a>&nbsp;
   <a href="https://github.com/abyssllll1?tab=repositories"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/btn-repos.svg" height="42" alt="All my repositories"></a>
 </p>
 
 ## 👋 About me
 
-I'm a cybersecurity student at **NUTECH, Islamabad**. I learn best by building, so most of what I study ends up as a working project: attacks on image classifiers, data structures written from scratch, and full web apps with real databases behind them.
+I'm a cybersecurity student at **NUTECH** who learns by building and testing things.
 
-- 🔐 **Focus:** where security meets AI, especially adversarial machine learning
-- 🌱 **Learning:** networking, ethical hacking and open source
-- 💬 **Ask me about:** Python, C++, data structures, or how to fool a neural network
+- 🔐 **Focus:** network security, ethical hacking and OSINT
+- 💻 **I code in:** Python and C++
+- 🌱 **Exploring:** AI security and open source
 
 ## 🚀 Projects
 
@@ -22,9 +21,9 @@ I'm a cybersecurity student at **NUTECH, Islamabad**. I learn best by building, 
 
 ### [Adversarial ML Lab](https://github.com/abyssllll1/adversarial-attack-defense)
 
-**How much can a photo change before a classifier changes its mind?** Upload a photo, attack it with FGSM or PGD, and compare a normally trained ResNet-18 with one trained to resist attacks. Grad-CAM shows what each model is looking at, and you can save the result as a PDF report.
+Shows how tiny changes to a photo can fool an AI model, and compares a normal model with one trained to resist attacks.
 
-`Python` `PyTorch` `Streamlit` `FastAPI` &nbsp; **[Try it live →](https://adversarial-attack-defense-hhqs4tdmu4cq6mevidwdft.streamlit.app/)**
+`Python` `PyTorch` `Streamlit` `FastAPI`
 
 <br>
 
@@ -32,7 +31,7 @@ I'm a cybersecurity student at **NUTECH, Islamabad**. I learn best by building, 
 
 ### [CampusPulse](https://github.com/abyssllll1/CampusPlus-)
 
-**Report it. Route it. Resolve it.** Students report campus problems, and the system sends each one to the right office, ranks it by urgency and escalates missed deadlines. The hash map, heaps, graph and Trie are all written from scratch in C++17, and Dijkstra's algorithm powers the walking directions. Built with Abdullah Faheem Qasim.
+Students report campus problems, and the right office gets them with the most urgent first. The data structures are written from scratch in C++. Built with Abdullah Faheem Qasim.
 
 `C++17` `SQLite` `CMake` `GoogleTest` `Docker`
 
@@ -42,11 +41,21 @@ I'm a cybersecurity student at **NUTECH, Islamabad**. I learn best by building, 
 
 ### [EstateElite](https://github.com/abyssllll1/Realestate)
 
-**Real estate management for the Pakistani market.** Listings, agents, transactions and client inquiries in one place, with search, filters and an admin dashboard. The PostgreSQL schema is normalized to 3NF.
+A property management system for the Pakistani market, with listings, agents, transactions and an admin dashboard.
 
 `TypeScript` `React` `Express` `Supabase` `Tailwind CSS`
 
 ## 🛠️ Skills
+
+**Security**
+
+<p>
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-nmap.svg" width="84" alt="Nmap">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-wireshark.svg" width="84" alt="Wireshark">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-osint.svg" width="84" alt="OSINT">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-networking.svg" width="84" alt="Networking">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-hacking.svg" width="84" alt="Ethical hacking">
+</p>
 
 **Languages and databases**
 
@@ -60,15 +69,15 @@ I'm a cybersecurity student at **NUTECH, Islamabad**. I learn best by building, 
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-supabase.svg" width="84" alt="Supabase">
 </p>
 
-**AI and web**
+**Web and AI**
 
 <p>
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-pytorch.svg" width="84" alt="PyTorch">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-streamlit.svg" width="84" alt="Streamlit">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-fastapi.svg" width="84" alt="FastAPI">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-react.svg" width="84" alt="React">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-express.svg" width="84" alt="Express">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-tailwindcss.svg" width="84" alt="Tailwind CSS">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-streamlit.svg" width="84" alt="Streamlit">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-pytorch.svg" width="84" alt="PyTorch">
 </p>
 
 **Tools**
@@ -80,8 +89,6 @@ I'm a cybersecurity student at **NUTECH, Islamabad**. I learn best by building, 
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-cmake.svg" width="84" alt="CMake">
 </p>
 
-**Concepts:** adversarial attacks and defenses · data structures and algorithms · database design
-
 ## 🤝 Let's connect
 
-Working on something in security or AI, or looking for a teammate on a student project? **[Message me on LinkedIn](https://www.linkedin.com/in/muhammad-abdullah-ali-307744386)**.
+Working on a security project or looking for a teammate? **[Message me on LinkedIn](https://www.linkedin.com/in/muhammad-abdullah-ali-307744386)**.
