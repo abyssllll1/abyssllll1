@@ -1,48 +1,35 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/header-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/header-light.svg" width="100%" alt="Muhammad Abdullah Ali, cybersecurity student"></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/header-light.svg" width="100%" alt="Muhammad Abdullah Ali, cybersecurity student">
+</picture>
 
-I'm a cybersecurity student at NUTECH, focused on network security, ethical hacking and OSINT. I also build software in Python and C++.
+I study cybersecurity at **NUTECH** in Islamabad. I use Wireshark to trace TCP connections and Cowrie logs to study SSH login attempts in my lab. I also build software in Python and C++.
 
-<a href="https://www.linkedin.com/in/muhammad-abdullah-ali-307744386"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/linkedin-light.svg" height="32" alt="LinkedIn"></picture></a>
-<a href="https://github.com/abyssllll1?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/repos-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/repos-light.svg" height="32" alt="Repositories"></picture></a>
+[LinkedIn](https://www.linkedin.com/in/muhammad-abdullah-ali-307744386) · [All repositories](https://github.com/abyssllll1?tab=repositories)
 
-## Projects
+## Adversarial ML Lab
 
-| Project | About | Built with |
-| :-- | :-- | :-- |
-| [**CampusPulse**](https://github.com/abyssllll1/CampusPlus-) | Campus issue reporting that sends each problem to the right office. Team project. | C++, SQLite |
-| [**EstateElite**](https://github.com/abyssllll1/Realestate) | Property management for listings, agents and transactions. | TypeScript, React, PostgreSQL |
-| [**Adversarial ML Lab**](https://github.com/abyssllll1/adversarial-attack-defense) | Tests how small image changes can fool an AI model. | Python, PyTorch |
+**What makes an image classifier mistake a cat for a dog?**
 
-## Skills
+This lab compares two CIFAR-10 classifiers. One trained on clean images. The other also saw deliberately altered images during training.
 
-**Security**
+> **Try the cat sample at `8/255`.** In one run, both models recognized the cat after random noise. With FGSM, which uses each model’s gradients to guide the pixel changes, both predicted **dog**.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/nmap-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/nmap-light.svg" height="32" alt="Nmap"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/wireshark-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/wireshark-light.svg" height="32" alt="Wireshark"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/osint-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/osint-light.svg" height="32" alt="OSINT"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/networking-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/networking-light.svg" height="32" alt="Networking"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/hacking-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/hacking-light.svg" height="32" alt="Ethical hacking"></picture>
+[**Open the demo →**](https://adversarial-attack-defense-hhqs4tdmu4cq6mevidwdft.streamlit.app/) · [Source code](https://github.com/abyssllll1/adversarial-attack-defense) · `Python` `PyTorch` `Streamlit`
 
-**Programming**
+## More projects
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/python-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/python-light.svg" height="32" alt="Python"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/cplusplus-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/cplusplus-light.svg" height="32" alt="C++"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/typescript-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/typescript-light.svg" height="32" alt="TypeScript"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/javascript-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/javascript-light.svg" height="32" alt="JavaScript"></picture>
+**[CampusPulse](https://github.com/abyssllll1/CampusPlus-)** · `C++` `SQLite`
 
-**Web and databases**
+Our team built a tool for NUTECH students to report campus problems. It sends each report to the right office and uses Dijkstra’s algorithm to find the nearest repair team.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/react-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/react-light.svg" height="32" alt="React"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/express-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/express-light.svg" height="32" alt="Express"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/fastapi-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/fastapi-light.svg" height="32" alt="FastAPI"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/tailwindcss-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/tailwindcss-light.svg" height="32" alt="Tailwind CSS"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/postgresql-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/postgresql-light.svg" height="32" alt="PostgreSQL"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/supabase-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/supabase-light.svg" height="32" alt="Supabase"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/sqlite-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/sqlite-light.svg" height="32" alt="SQLite"></picture>
+**[EstateElite](https://github.com/abyssllll1/Realestate)** · `TypeScript` `React` `PostgreSQL`
 
-**Tools**
+EstateElite helps real estate teams in Pakistan search property listings, manage agents and record transactions.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/git-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/git-light.svg" height="32" alt="Git"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/github-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/github-light.svg" height="32" alt="GitHub"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/docker-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/docker-light.svg" height="32" alt="Docker"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/cmake-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/cmake-light.svg" height="32" alt="CMake"></picture>
+## Skills and tools
+
+- **Security** · Network analysis, ethical hacking, open-source intelligence (OSINT), Wireshark, Nmap
+- **Languages** · Python, C++, TypeScript, JavaScript
+- **Web and databases** · React, Express, FastAPI, Tailwind CSS, PostgreSQL, Supabase, SQLite
+- **Tools** · Git, GitHub, Docker, CMake
