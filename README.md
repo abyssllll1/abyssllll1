@@ -3,7 +3,6 @@
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/header-light.svg" width="100%" alt="Muhammad Abdullah Ali, cybersecurity student">
 </picture>
 
-I study cybersecurity at **NUTECH** in Islamabad. I use Wireshark to trace TCP connections and Cowrie logs to study SSH login attempts in my lab. I also build software in Python and C++.
 
 [LinkedIn](https://www.linkedin.com/in/muhammad-abdullah-ali-307744386) · [All repositories](https://github.com/abyssllll1?tab=repositories)
 
