@@ -7,37 +7,28 @@
 
 ## Skills and tools
 
-**Security**
-
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-nmap.svg" height="32" alt="Nmap">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-wireshark.svg" height="32" alt="Wireshark">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-osint.svg" height="32" alt="OSINT">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-networking.svg" height="32" alt="Networking">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-hacking.svg" height="32" alt="Ethical hacking">
-
-**Languages**
-
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-python.svg" height="32" alt="Python">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-cplusplus.svg" height="32" alt="C++">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-typescript.svg" height="32" alt="TypeScript">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-javascript.svg" height="32" alt="JavaScript">
-
-**Web and databases**
-
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-react.svg" height="32" alt="React">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-express.svg" height="32" alt="Express">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-fastapi.svg" height="32" alt="FastAPI">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-tailwindcss.svg" height="32" alt="Tailwind CSS">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-postgresql.svg" height="32" alt="PostgreSQL">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-supabase.svg" height="32" alt="Supabase">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-sqlite.svg" height="32" alt="SQLite">
-
-**Tools**
-
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-git.svg" height="32" alt="Git">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-github.svg" height="32" alt="GitHub">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-docker.svg" height="32" alt="Docker">
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-cmake.svg" height="32" alt="CMake">
+<p>
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-nmap.svg" height="28" alt="Nmap">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-wireshark.svg" height="28" alt="Wireshark">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-osint.svg" height="28" alt="OSINT">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-networking.svg" height="28" alt="Networking">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-hacking.svg" height="28" alt="Ethical hacking">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-python.svg" height="28" alt="Python">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-cplusplus.svg" height="28" alt="C++">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-typescript.svg" height="28" alt="TypeScript">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-javascript.svg" height="28" alt="JavaScript">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-react.svg" height="28" alt="React">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-express.svg" height="28" alt="Express">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-fastapi.svg" height="28" alt="FastAPI">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-tailwindcss.svg" height="28" alt="Tailwind CSS">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-postgresql.svg" height="28" alt="PostgreSQL">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-supabase.svg" height="28" alt="Supabase">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-sqlite.svg" height="28" alt="SQLite">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-git.svg" height="28" alt="Git">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-github.svg" height="28" alt="GitHub">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-docker.svg" height="28" alt="Docker">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-cmake.svg" height="28" alt="CMake">
+</p>
 
 ## Adversarial ML Lab
 
