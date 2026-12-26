@@ -1,94 +1,48 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/banner-dark.svg"><img alt="Muhammad Abdullah Ali. Cybersecurity student. Networking, ethical hacking and OSINT." src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/banner-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/header-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/header-light.svg" width="100%" alt="Muhammad Abdullah Ali, cybersecurity student"></picture>
 
-<h3 align="center">I learn how systems break, so I can help secure them.</h3>
+I'm a cybersecurity student at NUTECH, focused on network security, ethical hacking and OSINT. I also build software in Python and C++.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-abdullah-ali-307744386"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
-  <a href="https://github.com/abyssllll1?tab=repositories"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/btn-repos.svg" height="42" alt="All my repositories"></a>
-</p>
+<a href="https://www.linkedin.com/in/muhammad-abdullah-ali-307744386"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/linkedin-light.svg" height="32" alt="LinkedIn"></picture></a>
+<a href="https://github.com/abyssllll1?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/repos-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/repos-light.svg" height="32" alt="Repositories"></picture></a>
 
-## 👋 About me
+## Projects
 
-I'm a cybersecurity student at **NUTECH** who learns by building and testing things.
+| Project | About | Built with |
+| :-- | :-- | :-- |
+| [**CampusPulse**](https://github.com/abyssllll1/CampusPlus-) | Campus issue reporting that sends each problem to the right office. Team project. | C++, SQLite |
+| [**EstateElite**](https://github.com/abyssllll1/Realestate) | Property management for listings, agents and transactions. | TypeScript, React, PostgreSQL |
+| [**Adversarial ML Lab**](https://github.com/abyssllll1/adversarial-attack-defense) | Tests how small image changes can fool an AI model. | Python, PyTorch |
 
-- 🔐 **Focus:** network security, ethical hacking and OSINT
-- 💻 **I code in:** Python and C++
-- 🌱 **Exploring:** AI security and open source
-
-## 🚀 Projects
-
-<a href="https://github.com/abyssllll1/adversarial-attack-defense"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/lab-dark.svg"><img alt="Illustration: a pixel cat plus tiny noise is misread as a dog" src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/lab-light.svg" width="100%"></picture></a>
-
-### [Adversarial ML Lab](https://github.com/abyssllll1/adversarial-attack-defense)
-
-Shows how tiny changes to a photo can fool an AI model, and compares a normal model with one trained to resist attacks.
-
-`Python` `PyTorch` `Streamlit` `FastAPI`
-
-<br>
-
-<a href="https://github.com/abyssllll1/CampusPlus-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/campus-dark.svg"><img alt="Illustration: a route found across a campus graph" src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/campus-light.svg" width="100%"></picture></a>
-
-### [CampusPulse](https://github.com/abyssllll1/CampusPlus-)
-
-Students report campus problems, and the right office gets them with the most urgent first. The data structures are written from scratch in C++. Built with Abdullah Faheem Qasim.
-
-`C++17` `SQLite` `CMake` `GoogleTest` `Docker`
-
-<br>
-
-<a href="https://github.com/abyssllll1/Realestate"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/estate-dark.svg"><img alt="Illustration: a row of houses and apartment blocks" src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/estate-light.svg" width="100%"></picture></a>
-
-### [EstateElite](https://github.com/abyssllll1/Realestate)
-
-A property management system for the Pakistani market, with listings, agents, transactions and an admin dashboard.
-
-`TypeScript` `React` `Express` `Supabase` `Tailwind CSS`
-
-## 🛠️ Skills
+## Skills
 
 **Security**
 
-<p>
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-nmap.svg" width="84" alt="Nmap">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-wireshark.svg" width="84" alt="Wireshark">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-osint.svg" width="84" alt="OSINT">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-networking.svg" width="84" alt="Networking">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-hacking.svg" width="84" alt="Ethical hacking">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/nmap-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/nmap-light.svg" height="32" alt="Nmap"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/wireshark-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/wireshark-light.svg" height="32" alt="Wireshark"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/osint-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/osint-light.svg" height="32" alt="OSINT"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/networking-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/networking-light.svg" height="32" alt="Networking"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/hacking-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/hacking-light.svg" height="32" alt="Ethical hacking"></picture>
 
-**Languages and databases**
+**Programming**
 
-<p>
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-python.svg" width="84" alt="Python">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-cplusplus.svg" width="84" alt="C++">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-typescript.svg" width="84" alt="TypeScript">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-javascript.svg" width="84" alt="JavaScript">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-postgresql.svg" width="84" alt="PostgreSQL">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-sqlite.svg" width="84" alt="SQLite">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-supabase.svg" width="84" alt="Supabase">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/python-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/python-light.svg" height="32" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/cplusplus-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/cplusplus-light.svg" height="32" alt="C++"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/typescript-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/typescript-light.svg" height="32" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/javascript-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/javascript-light.svg" height="32" alt="JavaScript"></picture>
 
-**Web and AI**
+**Web and databases**
 
-<p>
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-fastapi.svg" width="84" alt="FastAPI">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-react.svg" width="84" alt="React">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-express.svg" width="84" alt="Express">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-tailwindcss.svg" width="84" alt="Tailwind CSS">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-streamlit.svg" width="84" alt="Streamlit">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-pytorch.svg" width="84" alt="PyTorch">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/react-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/react-light.svg" height="32" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/express-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/express-light.svg" height="32" alt="Express"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/fastapi-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/fastapi-light.svg" height="32" alt="FastAPI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/tailwindcss-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/tailwindcss-light.svg" height="32" alt="Tailwind CSS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/postgresql-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/postgresql-light.svg" height="32" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/supabase-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/supabase-light.svg" height="32" alt="Supabase"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/sqlite-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/sqlite-light.svg" height="32" alt="SQLite"></picture>
 
 **Tools**
 
-<p>
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-git.svg" width="84" alt="Git">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-github.svg" width="84" alt="GitHub">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-docker.svg" width="84" alt="Docker">
-  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/skill-cmake.svg" width="84" alt="CMake">
-</p>
-
-## 🤝 Let's connect
-
-Working on a security project or looking for a teammate? **[Message me on LinkedIn](https://www.linkedin.com/in/muhammad-abdullah-ali-307744386)**.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/git-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/git-light.svg" height="32" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/github-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/github-light.svg" height="32" alt="GitHub"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/docker-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/docker-light.svg" height="32" alt="Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/cmake-dark.svg"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/cmake-light.svg" height="32" alt="CMake"></picture>
