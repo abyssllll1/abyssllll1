@@ -1,6 +1,8 @@
-<img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/terminal.svg" width="100%" alt="Muhammad Abdullah Ali, cybersecurity student. Networking, ethical hacking, OSINT, Python and C++.">
+# Muhammad Abdullah Ali
 
-<p align="center">
+Cybersecurity student at NUTECH, focused on networking, ethical hacking and OSINT.
+
+<p>
   <a href="https://www.linkedin.com/in/muhammad-abdullah-ali-307744386"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-linkedin.svg" height="32" alt="LinkedIn"></a>
   <a href="https://github.com/abyssllll1?tab=repositories"><img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-repos.svg" height="32" alt="Repositories"></a>
 </p>
