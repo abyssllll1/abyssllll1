@@ -20,6 +20,7 @@ Cybersecurity student at NUTECH, focused on networking, ethical hacking and OSIN
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-typescript.svg" height="28" alt="TypeScript">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-javascript.svg" height="28" alt="JavaScript">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-react.svg" height="28" alt="React">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-nodejs.svg" height="28" alt="Node.js">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-express.svg" height="28" alt="Express">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-fastapi.svg" height="28" alt="FastAPI">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-tailwindcss.svg" height="28" alt="Tailwind CSS">
