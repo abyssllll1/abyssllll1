@@ -55,3 +55,7 @@ Our team built a tool for NUTECH students to report campus problems. It sends ea
 **[EstateElite](https://github.com/abyssllll1/Realestate)** · `TypeScript` `React` `PostgreSQL`
 
 EstateElite helps real estate teams in Pakistan search property listings, manage agents and record transactions. The database is normalized to 3NF, and listings filter by city, type, bedrooms and budget.
+
+**[NUTECH Connect](https://github.com/abyssllll1/NUTECH_CONNECT)** · `TypeScript` `React` `Tailwind CSS`
+
+A campus app with fact-checked posts, department chats, a GPA calculator and an AI mentor that works offline. This is my redesigned version of [the original](https://github.com/raidingrain6/NUTECH_CONNECT).
