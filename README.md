@@ -36,7 +36,7 @@ Cybersecurity student at NUTECH, focused on networking, ethical hacking and OSIN
 
 **What makes an image classifier mistake a cat for a dog?**
 
-This lab compares two CIFAR-10 classifiers. One trained on clean images. The other also saw deliberately altered images during training.
+This lab compares two CIFAR-10 classifiers. One trained on clean images. The other also saw deliberately altered images during training. You can attack your own photo with FGSM or PGD, see which regions each model looked at, and save the result as a PDF report.
 
 > **Try the cat sample at `8/255`.** In one run, both models recognized the cat after random noise. With FGSM, which uses each model’s gradients to guide the pixel changes, both predicted **dog**.
 
