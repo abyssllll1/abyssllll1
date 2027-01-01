@@ -46,7 +46,7 @@ This lab compares two CIFAR-10 classifiers. One trained on clean images. The oth
 
 **[CampusPulse](https://github.com/abyssllll1/CampusPlus-)** · [Live demo](https://campuspulse-y04x.onrender.com) · `C++` `SQLite`
 
-Our team built a tool for NUTECH students to report campus problems. It sends each report to the right office and uses Dijkstra’s algorithm to find the nearest repair team.
+Our team built a tool for NUTECH students to report campus problems. It sends each report to the right office and uses Dijkstra’s algorithm to find the nearest repair team. We wrote every data structure from scratch, including the heaps, hash map and trie.
 
 **[EstateElite](https://github.com/abyssllll1/Realestate)** · `TypeScript` `React` `PostgreSQL`
 
