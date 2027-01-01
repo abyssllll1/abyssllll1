@@ -44,6 +44,10 @@ This lab compares two CIFAR-10 classifiers. One trained on clean images. The oth
 
 ## More projects
 
+**[Attack Replay Theatre](https://github.com/abyssllll1/Attack-Replay-Theatre)** · [Live demo](https://attack-replay-theatre.onrender.com) · `Python`
+
+A network intrusion simulator. Six rules spot attacks on a live map and explain why, and a simulated firewall blocks them. In a class battle, up to 60 players attack an imaginary campus from their phones.
+
 **[CampusPulse](https://github.com/abyssllll1/CampusPlus-)** · [Live demo](https://campuspulse-y04x.onrender.com) · `C++` `SQLite`
 
 Our team built a tool for NUTECH students to report campus problems. It sends each report to the right office and uses Dijkstra’s algorithm to find the nearest repair team. We wrote every data structure from scratch, including the heaps, hash map and trie.
