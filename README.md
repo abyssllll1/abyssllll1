@@ -23,6 +23,7 @@ Cybersecurity student at NUTECH, focused on networking, ethical hacking and OSIN
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-express.svg" height="28" alt="Express">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-fastapi.svg" height="28" alt="FastAPI">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-tailwindcss.svg" height="28" alt="Tailwind CSS">
+  <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-pytorch.svg" height="28" alt="PyTorch">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-postgresql.svg" height="28" alt="PostgreSQL">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-supabase.svg" height="28" alt="Supabase">
   <img src="https://raw.githubusercontent.com/abyssllll1/abyssllll1/main/assets/badge-sqlite.svg" height="28" alt="SQLite">
