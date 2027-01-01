@@ -44,6 +44,8 @@ This lab compares two CIFAR-10 classifiers. One trained on clean images. The oth
 
 ## More projects
 
+The live demos use free hosting, so the first visit can take about a minute.
+
 **[Attack Replay Theatre](https://github.com/abyssllll1/Attack-Replay-Theatre)** · [Live demo](https://attack-replay-theatre.onrender.com) · `Python`
 
 A network intrusion simulator. Six rules spot attacks on a live map and explain why, and a simulated firewall blocks them. In a class battle, up to 60 players attack an imaginary campus from their phones.
