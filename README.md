@@ -54,4 +54,4 @@ Our team built a tool for NUTECH students to report campus problems. It sends ea
 
 **[EstateElite](https://github.com/abyssllll1/Realestate)** · `TypeScript` `React` `PostgreSQL`
 
-EstateElite helps real estate teams in Pakistan search property listings, manage agents and record transactions.
+EstateElite helps real estate teams in Pakistan search property listings, manage agents and record transactions. The database is normalized to 3NF, and listings filter by city, type, bedrooms and budget.
